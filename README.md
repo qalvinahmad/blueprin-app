@@ -53,6 +53,18 @@ The apps share a Supabase backend.
 | --- | --- |
 | ![Admin users](assets/admin/users.png) | ![Admin projects](assets/admin/projects.png) |
 
+## Roles
+
+![Partner roles](assets/previews/preview-7.png)
+
+| Material store | Tradesperson | Subcontractor |
+| --- | --- | --- |
+| ![Material store dashboard](assets/roles/partner-supplier.png) | ![Tradesperson dashboard](assets/roles/partner-tukang.png) | ![Subcontractor dashboard](assets/roles/partner-subkontraktor.png) |
+
+![Project team roles](assets/previews/preview-8.png)
+
+<img src="assets/roles/project-team.png" width="300" alt="Project team roles on mobile">
+
 ## About the screenshots
 
 Mobile, Partner Hub and Admin Console screens were captured from local builds with sample data; names, prices and figures shown are not real. Web and desktop screens are earlier captures of the main application.
