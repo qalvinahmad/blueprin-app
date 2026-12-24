@@ -49,9 +49,9 @@ The apps share a Supabase backend.
 
 ## Admin Console
 
-| Overview | Projects |
+| Users | Projects |
 | --- | --- |
-| ![Admin overview](assets/admin/overview.png) | ![Admin projects](assets/admin/projects.png) |
+| ![Admin users](assets/admin/users.png) | ![Admin projects](assets/admin/projects.png) |
 
 ## About the screenshots
 
